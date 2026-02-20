@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Threads of Time – Interactive World History Timeline</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo-dot"></span>
+      <h1>Threads of Time</h1>
+    </div>
+    <p class="tagline">A sideways look at world history – civilizations, ideas, tech, art, and everyday life running in parallel.</p>
+  </header>
+
+  <main class="layout">
+    <section class="controls" aria-label="Timeline controls">
+      <div class="control-group">
+        <h2 class="control-title">Eras</h2>
+        <div id="era-buttons" class="pill-row" role="tablist" aria-label="Select an era"></div>
+      </div>
+
+      <div class="control-row">
+        <div class="control-group">
+          <h3 class="control-subtitle">Region focus</h3>
+          <select id="region-select" class="select">
+            <option value="all">🌍 All regions</option>
+            <option value="med-europe">Mediterranean &amp; Europe</option>
+            <option value="mena">Middle East &amp; North Africa</option>
+            <option value="south-asia">South Asia</option>
+            <option value="east-asia">East Asia</option>
+            <option value="africa">Sub‑Saharan Africa</option>
+            <option value="americas">Americas</option>
+            <option value="oceania">Oceania &amp; Pacific</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <h3 class="control-subtitle">Threads</h3>
+          <div id="thread-toggles" class="pill-row"></div>
+        </div>
+      </div>
+
+      <div class="snapshot-row" aria-label="Random snapshot">
+        <div class="snapshot-header">
+          <h3 class="control-subtitle">Jump to a moment</h3>
+          <button id="snapshot-button" class="pill snapshot-button" type="button">Random snapshot</button>
+        </div>
+        <div id="snapshot-box" class="snapshot-box">
+          <div class="snapshot-title">A cross-thread momentscape</div>
+          <div class="snapshot-meta"></div>
+          <ul class="snapshot-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="era-summary" aria-live="polite">
+      <h2 id="era-title"></h2>
+      <p id="era-tagline" class="era-tagline"></p>
+      <p id="era-dates" class="era-dates"></p>
+    </section>
+
+    <section class="timeline" aria-label="Timeline entries">
+      <div class="timeline-threads" id="timeline-threads">
+        <!-- Columns injected here -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made for fun. Not a textbook. Use it as a map, then go explore the terrain.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
