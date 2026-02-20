@@ -218,7 +218,7 @@ const ERAS = [
         region: "med-europe",
         title: "The Late Bronze Age systems crash",
         summary:
-          "Within a few decades, palaces from Greece to Hatti to parts of Egypt burn or vanish; droughts, rebellions, and mysterious "Sea Peoples" turn connected prosperity into fragmentation.",
+          "Within a few decades, palaces from Greece to Hatti to parts of Egypt burn or vanish; droughts, rebellions, and mysterious 'Sea Peoples' turn connected prosperity into fragmentation.",
       },
       {
         id: "bronze-olmec",
